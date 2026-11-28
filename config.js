@@ -7,9 +7,9 @@ const BOUTIQUE = {
   nom: "Ma Boutique",
   slogan: "Des produits de qualité, livrés chez vous à Douala",
   // Numéro WhatsApp : indicatif pays + numéro, SANS +, SANS espaces, SANS 00
-  whatsapp: "237600000000",
+  whatsapp: "237651308999",
   devise: "FCFA",
-  telephone: "+237 6 00 00 00 00",
+  telephone: "+237 6 51 30 89 99",
   email: "contact@maboutique.cm",
   adresse: "Bonapriso, Douala, Cameroun",
   horaires: "Lundi - Samedi : 8h - 19h",
