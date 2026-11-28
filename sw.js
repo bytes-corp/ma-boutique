@@ -1,6 +1,6 @@
 /* Cache hors-ligne : le site s'affiche même avec une connexion faible ou coupée.
    Changez VERSION à chaque mise à jour importante. */
-const VERSION = "ma-boutique-v3";
+const VERSION = "ma-boutique-v4";
 const FICHIERS = ["./", "contact.html","index.html","panier.html","produits.html", "style.css?v=3", "config.js?v=3", "app.js?v=3"];
 const DELAI = 4000; // au-delà de 4 s sans réponse du réseau, on affiche la copie en cache
 
@@ -8,7 +8,7 @@ self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("ma-boutique-") && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", e => {
   const req = e.request;
