@@ -40,3 +40,10 @@ input,textarea{padding:10px;border:1px solid #d1d5db;border-radius:8px;font:inhe
 footer{text-align:center;padding:30px;color:#6b7280;font-size:.9rem}
 #toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 20px;border-radius:8px;opacity:0;transition:.3s}
 #toast.show{opacity:1}
+
+/* Bouton WhatsApp flottant */
+.wa-flottant{position:fixed;right:18px;bottom:18px;z-index:999;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .2s}
+.wa-flottant:hover{transform:scale(1.08)}
+.wa-flottant svg{width:34px;height:34px;fill:#fff}
+#toast{bottom:90px!important}
+@media (max-width:600px){.wa-flottant{width:54px;height:54px;right:14px;bottom:14px}}
