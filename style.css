@@ -1,29 +1,29 @@
 :root{--c:#0f766e}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2937;background:#f8fafc;line-height:1.5}
-a{color:var(--c)}
+a{color:#0f766e;color:var(--c)}
 header{background:#fff;border-bottom:1px solid #e5e7eb;position:sticky;top:0;z-index:10}
 nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;flex-wrap:wrap;gap:10px}
-.logo{font-weight:800;font-size:1.3rem;color:var(--c);text-decoration:none}
+.logo{font-weight:800;font-size:1.3rem;color:#0f766e;color:var(--c);text-decoration:none}
 nav ul{list-style:none;display:flex;gap:18px;flex-wrap:wrap}
 nav ul a{text-decoration:none;color:#374151;font-weight:600}
-nav ul a.actif,nav ul a:hover{color:var(--c)}
-.compteur{background:var(--c);color:#fff;border-radius:99px;padding:0 8px;font-size:.8rem;margin-left:4px}
+nav ul a.actif,nav ul a:hover{color:#0f766e;color:var(--c)}
+.compteur{background:#0f766e;background:var(--c);color:#fff;border-radius:99px;padding:0 8px;font-size:.8rem;margin-left:4px}
 main{max-width:1100px;margin:auto;padding:30px 20px}
-.hero{background:var(--c);color:#fff;border-radius:16px;padding:60px 30px;text-align:center;margin-bottom:40px}
+.hero{background:#0f766e;background:var(--c);color:#fff;border-radius:16px;padding:60px 30px;text-align:center;margin-bottom:40px}
 .hero h1{font-size:2.2rem;margin-bottom:10px}
-.btn,button{background:var(--c);color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;font-size:.95rem}
-.hero .btn{background:#fff;color:var(--c);margin-top:20px}
+.btn,button{background:#0f766e;background:var(--c);color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block;font-size:.95rem}
+.hero .btn{background:#fff;color:#0f766e;color:var(--c);margin-top:20px}
 h2{margin-bottom:20px}
-.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,min1fr);grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
 .carte{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;flex-direction:column}
-.visuel{aspect-ratio:4/3;background:var(--c);opacity:.9;position:relative;display:flex;align-items:center;justify-content:center}
+.visuel{min-height:160px;aspect-ratio:4/3;background:#0f766e;background:var(--c);opacity:.9;position:relative;display:flex;align-items:center;justify-content:center}
 .visuel span{color:#fff;font-size:3rem;font-weight:800}
-.visuel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visuel img{position:absolute;top:0;right:0;bottom:0;left:0;inset:0;width:100%;height:100%;object-fit:cover}
 .infos{padding:16px;display:flex;flex-direction:column;flex:1}
 .infos p{color:#6b7280;font-size:.9rem;flex:1;margin:4px 0 12px}
 .bas{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.atouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px}
+.atouts{display:grid;grid-template-columns:repeat(auto-fit,min1fr);grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px}
 .atouts div{background:#fff;padding:20px;border-radius:12px}
 table{width:100%;background:#fff;border-collapse:collapse;border-radius:12px;overflow:hidden}
 th,td{padding:12px;text-align:left;border-bottom:1px solid #eee}
@@ -34,7 +34,7 @@ input,textarea{padding:10px;border:1px solid #d1d5db;border-radius:8px;font:inhe
 .wa{background:#25D366}
 .lien{background:none;color:#6b7280;text-decoration:underline}
 .vide{background:#fff;padding:30px;border-radius:12px;text-align:center}
-.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,min1fr);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .contact .bloc{background:#fff;padding:20px;border-radius:12px}
 .contact p{margin:8px 0}
 footer{text-align:center;padding:30px;color:#6b7280;font-size:.9rem}
@@ -47,3 +47,7 @@ footer{text-align:center;padding:30px;color:#6b7280;font-size:.9rem}
 .wa-flottant svg{width:34px;height:34px;fill:#fff}
 #toast{bottom:90px!important}
 @media (max-width:600px){.wa-flottant{width:54px;height:54px;right:14px;bottom:14px}}
+
+/* Sans JavaScript (Opera Mini, vieux téléphones) : on cache le panier, on garde la commande WhatsApp */
+.no-js .avec-js{display:none!important}
+.cmd-wa{display:block;margin-top:10px;font-weight:600;font-size:.9rem;color:#128c4a}
