@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact</title><link rel="stylesheet" href="style.css"></head><body>
+<header><nav><a class="logo" href="index.html" data-b="nom">Ma Boutique</a><ul>
+<li><a href="index.html">Accueil</a></li><li><a href="produits.html">Produits</a></li><li><a href="panier.html">Panier <span class="compteur">0</span></a></li><li><a href="contact.html" class="actif">Contact</a></li></ul></nav></header>
+<main>
+<h2>Contactez-nous</h2><div class="contact"><div class="bloc"><h3>Nos coordonnées</h3>
+<p><strong>Téléphone :</strong> <span data-b="telephone"></span></p><p><strong>Email :</strong> <span data-b="email"></span></p>
+<p><strong>Adresse :</strong> <span data-b="adresse"></span></p><p><strong>Horaires :</strong> <span data-b="horaires"></span></p>
+<p><a class="btn wa wa-lien" href="#" target="_blank">Écrire sur WhatsApp</a></p></div>
+<form onsubmit="event.preventDefault();window.open('https://wa.me/'+BOUTIQUE.whatsapp+'?text='+encodeURIComponent('Bonjour, je suis '+n.value+'. '+m.value),'_blank')">
+<h3>Envoyer un message</h3><input id="n" placeholder="Votre nom" required><textarea id="m" rows="5" placeholder="Votre message" required></textarea><button type="submit">Envoyer via WhatsApp</button></form></div>
+</main>
+<footer>© 2026 <span data-b="nom"></span> · <span data-b="adresse"></span></footer>
+<script src="config.js"></script><script src="app.js"></script></body></html>
